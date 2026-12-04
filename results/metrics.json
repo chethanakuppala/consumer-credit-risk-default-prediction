@@ -1,0 +1,103 @@
+{
+  "data": {
+    "rows": 60000,
+    "features_raw": 16,
+    "features_engineered": 22,
+    "default_rate": 0.0919
+  },
+  "selected_features": [
+    "revolving_utilization",
+    "total_late",
+    "debt_to_income",
+    "employment_years",
+    "credit_history_months",
+    "times_90_late",
+    "inquiries_6m",
+    "annual_income",
+    "times_60_89_late",
+    "home_ownership",
+    "est_monthly_payment",
+    "num_open_credit_lines",
+    "loan_purpose"
+  ],
+  "dropped_for_correlation": [
+    "times_30_59_late",
+    "age",
+    "ever_90dpd",
+    "loan_amount"
+  ],
+  "dropped_for_wrong_sign": [
+    "num_real_estate_loans"
+  ],
+  "scorecard_coefficients": {
+    "revolving_utilization": -0.682,
+    "total_late": -0.3829,
+    "debt_to_income": -0.2971,
+    "employment_years": -0.2847,
+    "credit_history_months": -0.5089,
+    "times_90_late": -0.3934,
+    "inquiries_6m": -0.4048,
+    "annual_income": -0.3559,
+    "times_60_89_late": -0.2724,
+    "home_ownership": -0.4066,
+    "est_monthly_payment": -0.111,
+    "num_open_credit_lines": -0.253,
+    "loan_purpose": -1.1946
+  },
+  "logistic_scorecard": {
+    "train": {
+      "AUC": 0.8416,
+      "Gini": 0.6832,
+      "KS": 0.5234,
+      "Brier": 0.065,
+      "LogLoss": 0.2295
+    },
+    "test": {
+      "AUC": 0.8231,
+      "Gini": 0.6462,
+      "KS": 0.49,
+      "Brier": 0.0671,
+      "LogLoss": 0.2384
+    },
+    "cv_auc_mean": 0.8412,
+    "cv_auc_std": 0.006
+  },
+  "gradient_boosting": {
+    "train": {
+      "AUC": 0.8827,
+      "Gini": 0.7654,
+      "KS": 0.5984,
+      "Brier": 0.0584,
+      "LogLoss": 0.2058
+    },
+    "test": {
+      "AUC": 0.822,
+      "Gini": 0.6439,
+      "KS": 0.4951,
+      "Brier": 0.0672,
+      "LogLoss": 0.2389
+    },
+    "cv_auc_mean": 0.8387,
+    "cv_auc_std": 0.0064,
+    "n_trees": 144
+  },
+  "psi_score_train_vs_test": 0.001,
+  "top_decile_bad_capture": 0.4538,
+  "top_3_deciles_bad_capture": 0.7414,
+  "top_decile_lift": 4.5378,
+  "expected_loss": {
+    "LGD_assumption": 0.45,
+    "portfolio_EAD": 271195400.0,
+    "predicted_EL": 8482748.0,
+    "realized_loss_proxy": 8631765.0,
+    "EL_rate_pct_of_EAD": 3.13
+  },
+  "recommended_cutoff": {
+    "target_bad_rate": 0.046,
+    "cutoff": 540,
+    "approval_rate": 0.8098,
+    "bad_rate_approved": 0.042,
+    "bads_avoided_pct": 0.6302,
+    "loss_reduction_pct": 0.5459
+  }
+}

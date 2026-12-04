@@ -1,0 +1,89 @@
+feature,bin,n,bad_rate,woe,points
+revolving_utilization,"(-inf, 0.101]",5251,0.016,1.824,78
+revolving_utilization,"(0.101, 0.2]",5256,0.0268,1.2984,68
+revolving_utilization,"(0.2, 0.297]",5243,0.0404,0.8752,60
+revolving_utilization,"(0.297, 0.394]",5252,0.0501,0.6517,55
+revolving_utilization,"(0.394, 0.498]",5252,0.0743,0.2325,47
+revolving_utilization,"(0.498, 0.612]",5247,0.1001,-0.0936,41
+revolving_utilization,"(0.612, 0.755]",5251,0.1533,-0.581,31
+revolving_utilization,"(0.755, inf]",5248,0.2746,-1.3181,17
+total_late,"(-inf, 0.0]",28114,0.0457,0.7476,51
+total_late,"(0.0, 1.0]",9552,0.1221,-0.3173,39
+total_late,"(1.0, inf]",4334,0.3251,-1.5597,25
+debt_to_income,"(-inf, 0.14]",5257,0.0276,1.2699,53
+debt_to_income,"(0.14, 0.198]",5254,0.0474,0.7095,49
+debt_to_income,"(0.198, 0.241]",5249,0.0532,0.5889,48
+debt_to_income,"(0.241, 0.279]",5241,0.0675,0.3343,45
+debt_to_income,"(0.279, 0.318]",5256,0.0835,0.105,43
+debt_to_income,"(0.318, 0.362]",5248,0.0943,-0.0283,42
+debt_to_income,"(0.362, 0.421]",5245,0.1365,-0.4454,39
+debt_to_income,"(0.421, inf]",5250,0.2255,-1.0559,33
+employment_years,"(-inf, 1.1]",5150,0.2359,-1.1144,33
+employment_years,"(1.1, 2.2]",5135,0.1223,-0.3191,40
+employment_years,"(12.0, inf]",4923,0.0345,1.0386,51
+employment_years,"(2.2, 3.3]",5015,0.0885,0.0414,43
+employment_years,"(3.3, 4.5]",4704,0.0725,0.2584,45
+employment_years,"(4.5, 6.1]",4978,0.0669,0.3447,45
+employment_years,"(6.1, 8.3]",4989,0.0575,0.5054,47
+employment_years,"(8.3, 12.0]",5015,0.0512,0.6274,48
+employment_years,MISSING,2091,0.089,0.0348,43
+credit_history_months,"(-inf, 70.0]",5333,0.2237,-1.0455,27
+credit_history_months,"(118.0, 157.0]",5272,0.1038,-0.134,41
+credit_history_months,"(157.0, 196.0]",5222,0.08,0.1513,45
+credit_history_months,"(196.0, 237.0]",5294,0.0659,0.3603,48
+credit_history_months,"(237.0, 286.0]",5282,0.0598,0.4638,49
+credit_history_months,"(286.0, 353.0]",5179,0.0448,0.7684,54
+credit_history_months,"(353.0, inf]",5244,0.0338,1.0623,58
+credit_history_months,"(70.0, 118.0]",5174,0.1216,-0.3124,38
+times_90_late,0,38664,0.074,0.2367,45
+times_90_late,1,2991,0.2698,-1.2944,28
+times_90_late,2,295,0.5153,-2.3504,16
+times_90_late,3,43,0.7907,-3.5793,2
+times_90_late,4,6,0.8333,-3.5889,2
+times_90_late,9,1,1.0,-3.3882,4
+inquiries_6m,"(-inf, 1.0]",29637,0.0619,0.4284,48
+inquiries_6m,"(1.0, 2.0]",7437,0.1168,-0.2678,39
+inquiries_6m,"(2.0, inf]",4926,0.2351,-1.1104,30
+annual_income,"(-inf, 27000.0]",4938,0.1918,-0.8512,34
+annual_income,"(107200.0, inf]",4880,0.0322,1.1116,54
+annual_income,"(27000.0, 35700.0]",4877,0.1296,-0.3853,39
+annual_income,"(35700.0, 44200.0]",4898,0.1031,-0.1269,41
+annual_income,"(44200.0, 53700.0]",4892,0.0889,0.0366,43
+annual_income,"(53700.0, 64962.5]",4836,0.0738,0.2389,45
+annual_income,"(64962.5, 79900.0]",4901,0.0606,0.4501,47
+annual_income,"(79900.0, 107200.0]",4884,0.0455,0.7531,50
+annual_income,MISSING,2894,0.1068,-0.1665,41
+times_60_89_late,0,37743,0.0743,0.2334,44
+times_60_89_late,1,3799,0.2214,-1.0321,34
+times_60_89_late,2,393,0.4377,-2.0394,27
+times_60_89_late,3,49,0.6531,-2.9084,20
+times_60_89_late,4,12,0.75,-3.2879,17
+times_60_89_late,5,2,1.0,-3.8988,12
+times_60_89_late,6,1,1.0,-3.388,16
+times_60_89_late,7,1,1.0,-3.388,16
+home_ownership,MORTGAGE,18231,0.0553,0.5468,49
+home_ownership,OWN,6075,0.0523,0.6047,50
+home_ownership,RENT,17694,0.1432,-0.5013,37
+est_monthly_payment,"(-inf, 126.214]",5304,0.1499,-0.5544,41
+est_monthly_payment,"(126.214, 195.964]",5261,0.1247,-0.3413,41
+est_monthly_payment,"(195.964, 272.357]",5227,0.1031,-0.1272,42
+est_monthly_payment,"(272.357, 358.715]",5310,0.0983,-0.074,42
+est_monthly_payment,"(358.715, 465.0]",5211,0.086,0.0734,43
+est_monthly_payment,"(465.0, 617.786]",5188,0.0767,0.1973,43
+est_monthly_payment,"(617.786, 886.822]",5263,0.0542,0.5693,44
+est_monthly_payment,"(886.822, inf]",5236,0.0416,0.8447,45
+num_open_credit_lines,"(-inf, 5.0]",8118,0.0684,0.3218,45
+num_open_credit_lines,"(10.0, 12.0]",5291,0.1117,-0.2166,41
+num_open_credit_lines,"(12.0, inf]",3306,0.1355,-0.4372,39
+num_open_credit_lines,"(5.0, 6.0]",4883,0.0739,0.2372,44
+num_open_credit_lines,"(6.0, 7.0]",5583,0.0844,0.0941,43
+num_open_credit_lines,"(7.0, 8.0]",5593,0.0878,0.0506,43
+num_open_credit_lines,"(8.0, 9.0]",5131,0.1004,-0.0971,42
+num_open_credit_lines,"(9.0, 10.0]",4095,0.1048,-0.145,41
+loan_purpose,auto,4055,0.0703,0.2912,53
+loan_purpose,credit_card,8521,0.0851,0.0851,45
+loan_purpose,debt_consolidation,16007,0.0943,-0.0272,42
+loan_purpose,home_improvement,4228,0.0785,0.1717,48
+loan_purpose,medical,2560,0.1117,-0.2177,35
+loan_purpose,other,4178,0.1024,-0.1201,38
+loan_purpose,small_business,2451,0.1208,-0.3058,32

@@ -1,0 +1,23 @@
+,IV,predictive_power
+revolving_utilization,0.8626335048245775,Very strong
+total_late,0.752456825204341,Very strong
+debt_to_income,0.4581686971165477,Strong
+employment_years,0.4136648791490586,Strong
+credit_history_months,0.4103851034194751,Strong
+times_90_late,0.364431617439771,Strong
+times_30_59_late,0.35813374800401776,Strong
+inquiries_6m,0.3463348824713226,Strong
+age,0.3391473165595674,Strong
+ever_90dpd,0.33118364085050706,Strong
+annual_income,0.31063194263766836,Strong
+times_60_89_late,0.3042579023117824,Strong
+home_ownership,0.2750883555718905,Medium
+est_monthly_payment,0.1688831688119381,Medium
+loan_amount,0.1633514227269256,Medium
+num_open_credit_lines,0.052769306356840344,Weak
+num_real_estate_loans,0.02931380187065366,Weak
+loan_purpose,0.02259080015475278,Weak
+term_months,0.010574901298469906,Not useful
+loan_to_income,0.00982948085559401,Not useful
+payment_to_income,0.0038646871957162955,Not useful
+income_missing,0.0022316516692226845,Not useful
